@@ -1,0 +1,3 @@
+Question_ID,Domain,Question,Response,Evidence_Comments
+Q01,Authentication,Is MFA enforced for all remote and administrative access?,Yes,"Okta MFA policy, screenshot attached"
+Q02,Encryption,Is customer data encrypted at rest and in transit?,Partial,TLS 1.2 in transit; at-rest encryption planned

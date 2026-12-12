@@ -1,0 +1,21 @@
+Question_ID,Domain,Question,Response,Evidence_Comments
+Q01,Governance,Do you maintain a documented information security policy approved by management and reviewed at least annually?,Yes,ISMS policy v5.1 approved by CEO Mar 2026; annual review cycle.
+Q02,Access Control,Is access to systems processing customer data granted on least privilege with quarterly user access reviews?,Yes,Quarterly access reviews in Okta; last completed Sep 2026.
+Q03,Authentication,Is multi-factor authentication (MFA) enforced for all remote and administrative access?,Yes,Okta MFA enforced for all users; FIDO2 keys for administrators.
+Q04,Privileged Access,Are privileged accounts managed through a PAM solution with session logging?,Yes,CyberArk PAM with recorded privileged sessions.
+Q05,Encryption,Is customer data encrypted at rest (AES-256 or equivalent) and in transit (TLS 1.2+)?,Yes,AES-256 via AWS KMS with annual key rotation; TLS 1.2+ enforced.
+Q06,Vulnerability Management,Do you run authenticated vulnerability scans at least monthly and remediate critical findings within 15 days?,Yes,Weekly authenticated scans (Tenable); critical SLA 7 days.
+Q07,Security Testing,Is an independent penetration test performed at least annually?,Yes,Annual CREST penetration test Jun 2026; no open high findings.
+Q08,Logging & Monitoring,"Are security logs centrally collected, retained for at least 12 months and monitored 24x7?",Partial,Logs centralised in Splunk with 24x7 SOC; retention 6 months (12 months planned Q1 2027).
+Q09,Incident Response,Do you have a tested incident response plan with customer notification within 72 hours?,Yes,IR plan v3; tabletop exercise Aug 2026; 48-hour customer notification clause.
+Q10,Business Continuity,Are business continuity / disaster recovery plans tested annually with defined RTO and RPO?,Yes,DR test Apr 2026; RTO 4h / RPO 1h.
+Q11,Backup,"Are backups encrypted, stored off-site or immutable, and restore-tested?",Yes,Immutable encrypted S3 backups; quarterly restore tests.
+Q12,Supplier Management,Do you assess the security of your own sub-processors (fourth parties)?,Yes,
+Q13,Cloud Security,Are cloud environments configured against a hardening baseline (e.g. CIS) with posture monitoring?,Yes,CIS benchmarks enforced via AWS Security Hub.
+Q14,Secure Development,Do you follow a secure SDLC including code review and SAST/DAST testing?,Yes,Semgrep SAST and DAST gates in CI pipeline; mandatory code review.
+Q15,HR Security,Are employees background-screened and trained in security awareness annually?,Yes,Background checks for all staff; awareness training 98% completion.
+Q16,Privacy,Do you maintain a record of processing activities and support data subject requests under GDPR?,Yes,RoPA maintained; data subject requests handled within 30 days.
+Q17,Data Deletion,Is customer data securely deleted at contract termination with a certificate of destruction?,Yes,Deletion within 30 days of termination; certificate of destruction on request.
+Q18,Malware Protection,Is EDR / anti-malware deployed on all endpoints and servers?,Yes,CrowdStrike Falcon on 100% of endpoints and servers.
+Q19,Compliance,Do you hold a current ISO/IEC 27001 certification or SOC 2 Type II report?,Yes,ISO/IEC 27001:2022 certified; SOC 2 Type II report for period ending Jun 2026.
+Q20,Physical Security,Are data center facilities protected by physical access controls?,N/A,AWS data centres; physical controls inherited (AWS SOC 2).

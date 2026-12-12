@@ -1,0 +1,21 @@
+Question_ID,Domain,Question,Response,Evidence_Comments
+Q01,Governance,Do you maintain a documented information security policy approved by management and reviewed at least annually?,Partial,Draft policy exists; not yet approved by management.
+Q02,Access Control,Is access to systems processing customer data granted on least privilege with quarterly user access reviews?,No,Access granted by team leads; no formal access reviews.
+Q03,Authentication,Is multi-factor authentication (MFA) enforced for all remote and administrative access?,Partial,MFA on VPN only; admin console still uses passwords.
+Q04,Privileged Access,Are privileged accounts managed through a PAM solution with session logging?,No,Shared admin accounts used by the engineering team.
+Q05,Encryption,Is customer data encrypted at rest (AES-256 or equivalent) and in transit (TLS 1.2+)?,Partial,TLS 1.2 in transit; production database not encrypted at rest.
+Q06,Vulnerability Management,Do you run authenticated vulnerability scans at least monthly and remediate critical findings within 15 days?,No,Ad-hoc scanning before major releases only.
+Q07,Security Testing,Is an independent penetration test performed at least annually?,No,No external penetration test performed to date.
+Q08,Logging & Monitoring,"Are security logs centrally collected, retained for at least 12 months and monitored 24x7?",Partial,Application logs kept 30 days; no SIEM or 24x7 monitoring.
+Q09,Incident Response,Do you have a tested incident response plan with customer notification within 72 hours?,No,Incidents handled informally by the CTO.
+Q10,Business Continuity,Are business continuity / disaster recovery plans tested annually with defined RTO and RPO?,,
+Q11,Backup,"Are backups encrypted, stored off-site or immutable, and restore-tested?",Daily snapshots,Daily database snapshots; restore never tested.
+Q12,Supplier Management,Do you assess the security of your own sub-processors (fourth parties)?,No,Sub-processors not formally assessed.
+Q13,Cloud Security,Are cloud environments configured against a hardening baseline (e.g. CIS) with posture monitoring?,Partial,Single AWS account; no hardening baseline defined.
+Q14,Secure Development,Do you follow a secure SDLC including code review and SAST/DAST testing?,Partial,Peer code review only; no SAST/DAST.
+Q15,HR Security,Are employees background-screened and trained in security awareness annually?,Yes,
+Q16,Privacy,Do you maintain a record of processing activities and support data subject requests under GDPR?,Partial,DPA template available; no record of processing.
+Q17,Data Deletion,Is customer data securely deleted at contract termination with a certificate of destruction?,,
+Q18,Malware Protection,Is EDR / anti-malware deployed on all endpoints and servers?,Partial,Defender on laptops; servers not covered.
+Q19,Compliance,Do you hold a current ISO/IEC 27001 certification or SOC 2 Type II report?,No,Planning SOC 2 readiness in 2027.
+Q20,Physical Security,Are data center facilities protected by physical access controls?,N/A,Fully hosted on AWS; physical controls inherited.
